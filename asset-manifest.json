@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react-shopping-cart/static/css/main.4739d8f9.css",
+    "main.js": "/react-shopping-cart/static/js/main.b1e2fcf6.js",
+    "static/media/1.jpeg": "/react-shopping-cart/static/media/1.315f34dfe90bff0dbd36.jpeg",
+    "index.html": "/react-shopping-cart/index.html",
+    "main.4739d8f9.css.map": "/react-shopping-cart/static/css/main.4739d8f9.css.map",
+    "main.b1e2fcf6.js.map": "/react-shopping-cart/static/js/main.b1e2fcf6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4739d8f9.css",
+    "static/js/main.b1e2fcf6.js"
+  ]
+}
