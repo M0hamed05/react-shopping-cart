@@ -6,15 +6,17 @@ A multi-view React shopping cart application **built from scratch without a tuto
 
 ## 🎥 Demo Preview
 
-https://github.com/user-attachments/assets/755c1a49-2e7d-40c8-8451-45de4844d0e8
+https://github.com/user-attachments/assets/77e37d34-c1eb-4b16-b42c-69a299515e4a
 
 ---
 
 ## ✨ Key Features
 
-- **Multi-View Navigation:** Seamless switching between **Home**, **Shop**, and **Cart** views.
+- **Multi-View Navigation:** Seamless switching between **Home** (landing banner), **Shop** (product catalog), and **Cart** views.
 - **Real-Time Search & Sorting:** Filter products instantly by name and sort dynamically by `None`, `Price`, or `Rate`.
-- **Persistent Shopping Cart:** Add items, manage quantities, and retain cart state across reloads using **Local Storage**.
+- **Persistent Shopping Cart:** Add items, manage quantities, and retain cart state across page reloads using **Local Storage**.
+- **Interactive Product Cards:** Displays product category, rating, price, and instant cart feedback.
+
 
 ---
 
