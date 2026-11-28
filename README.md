@@ -2,6 +2,8 @@
 
 A multi-view React shopping cart application **built from scratch without a tutorial**, featuring real-time product search, dynamic sorting by price and rating, and persistent cart management via Local Storage.
 
+🔗 **Live Demo:** [https://m0hamed05.github.io/react-shopping-cart/](https://m0hamed05.github.io/react-shopping-cart/)
+
 ---
 
 ## 🎥 Demo Preview
