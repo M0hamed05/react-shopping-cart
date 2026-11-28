@@ -20,19 +20,18 @@ https://github.com/user-attachments/assets/77e37d34-c1eb-4b16-b42c-69a299515e4a
 
 ---
 
-## 🧠 Concepts Practiced
+## 🛠️ Tech Stack
+
+- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3
+
+---
+## Concepts Practiced
 
 - Component architecture & props passing
 - State management with `useState`
 - Conditional view rendering
 - Array filtering & sorting logic
 - Persisting state in browser `localStorage`
-
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** React, JavaScript (ES6+), HTML5, CSS3
 
 ---
 
